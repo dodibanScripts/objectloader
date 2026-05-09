@@ -1,0 +1,5 @@
+<Map>
+    <MapMeta Creator="Ruskivotka"/>
+    <WorldSettings DisablePeds="false" Guarmahorizon="false" SnowCoverage="0" NoTrains="false" Weather="0" Time_Hour="17" Time_Minutes="1" Time_Seconds="59" Time_Freezed="false" Player_And_Group_1_Relation="0" Player_And_Group_2_Relation="0" Player_And_Group_3_Relation="0" Player_And_Group_4_Relation="0" Player_And_Group_5_Relation="0" Player_And_Group_6_Relation="0" Group_1_And_2_Relation="0" Group_1_And_3_Relation="0" Group_1_And_4_Relation="0" Group_1_And_5_Relation="0" Group_2_And_3_Relation="0" Group_2_And_4_Relation="0" Group_2_And_5_Relation="0" Group_3_And_4_Relation="0" Group_3_And_5_Relation="0" Group_3_And_6_Relation="0" Group_4_And_5_Relation="0" Group_4_And_6_Relation="0" Group_5_And_6_Relation="0"/>
+    <DeletedObject Hash="822992091" Position_x="-779.11822" Position_y="-1328.71948" Position_z="42.63483"/>
+</Map>
